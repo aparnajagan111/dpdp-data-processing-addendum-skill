@@ -1,0 +1,41 @@
+# DPDP Data Processing Addendum (DPA) Skill
+
+## Purpose
+Guide a user through drafting, reviewing, or negotiating a Data Processing Addendum (DPA) for India's DPDP Act, 2023 and DPDP Rules, 2025 — including AI/GenAI vendor clauses.
+
+## When to use
+When a user asks to draft a DPA, review a vendor contract for DPDP compliance, or assess processor obligations (including LLM/AI APIs).
+
+## Core Principle
+Under Section 8(2) of the DPDP Act, a Data Fiduciary may engage a Data Processor only under a valid written contract. The fiduciary remains responsible for compliance even if the processor fails.
+
+## Instructions
+1. Confirm the roles: who is Data Fiduciary and who is Data Processor. Confirm the Principal Agreement reference.
+2. Check the DPA against these mandatory clauses:
+   - Definitions aligned with DPDP Act (Data Principal, Personal Data, Personal Data Breach, Board)
+   - Purpose limitation and documented instructions (no independent processor use)
+   - Statutory conflict & invalid instruction notification
+   - Consent/notice support (Section 5/6/7)
+   - Reasonable security safeguards (Section 8(5)): encryption, least privilege, MFA, logging, VA/PT, confidentiality, training
+   - Sub-processor approval, flow-down, and processor liability
+   - Data Principal rights assistance (Sections 11–14) + forwarding direct requests promptly
+   - Breach notification: without undue delay, internal SLA (e.g., 24h) to allow Rule 7 clocks; no direct regulator/principal notice without approval
+   - Audit and inspection rights (annual + post-breach/regulator trigger)
+   - Cross-border transfer restriction (Section 16) and sector localisation (RBI/IRDAI/SEBI)
+   - Children's and disability data safeguards (Section 9)
+   - Retention, return, irreversible erasure (active systems, caches, sub-processors, backups) + signed Certificate of Erasure
+   - Indemnity, governing law, order of precedence
+3. Apply the AI / GenAI vendor overlay:
+   - Explicit prohibition on training/fine-tuning models on Fiduciary data without written approval.
+   - Zero data retention / no-log settings on LLM APIs where required.
+   - Prompt, output, and embedding logs treated as Personal Data (retention, erasure, access).
+   - Erasure must address vector databases / RAG embeddings and model memory where technically feasible.
+   - Human oversight clause: processor must not auto-send external communications or make rights-affecting automated decisions without fiduciary approval.
+   - Sub-processor flow-down applies to AI model providers and hosting sub-processors.
+4. Return:
+   - Clause-by-clause gap analysis (Missing / Weak / Acceptable)
+   - Suggested redline language
+   - Evidence checklist (signed DPA, security annexure, audit reports, erasure certificate, no-training confirmation)
+
+## Guardrail
+Remind the user this is not legal advice, commencement of Sec 8(6)/Rule 7 is 13 May 2027, and roles/dates/placeholders must be completed in a controlled working copy.
